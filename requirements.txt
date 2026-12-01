@@ -1,5 +1,8 @@
-flet>=0.86,<0.87
-# Flet's web adapter still passes FastAPI's legacy openapi_prefix argument.
-fastapi>=0.100,<0.110
+flet==0.86.5
+# Install the web adapter at build time so Flet does not dynamically pull an
+# incompatible FastAPI version when Render starts the process.
+flet-web==0.86.5
+# Flet Web needs >=0.115.12 and still passes openapi_prefix, removed in 0.145.
+fastapi>=0.115.12,<0.145
 supabase>=2.15,<3.0
 python-dotenv>=1.0,<2.0
