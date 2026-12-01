@@ -42,9 +42,9 @@ O arquivo `.env` já está no `.gitignore`. Não envie credenciais ao GitHub. Em
 
 ## Publicar no Render
 
-1. Envie o projeto ao seu repositório, conferindo antes que `.env` não foi incluído.
+1. Publique o repositório no GitHub. O `.gitignore` exclui `.env` e `.venv`; confira que o arquivo `.env` não foi incluído.
 2. No Render, crie um **Web Service** conectado ao repositório. `render.yaml` informa o comando de build (`pip install -r requirements.txt`) e inicialização (`python main.py`).
-3. No painel do serviço, configure `SUPABASE_URL` e `SUPABASE_KEY` como variáveis privadas, usando somente a chave pública anon/publishable. O Render fornece a porta por `PORT`.
+3. No painel do serviço, configure `SUPABASE_URL`, `SUPABASE_KEY` e `APP_URL` como variáveis privadas, usando somente a chave pública anon/publishable e a URL pública que o Render atribuir ao serviço. O Render fornece a porta por `PORT`; `.python-version` fixa Python 3.13.3.
 4. Configure `APP_URL` com o endereço público do serviço e adicione esse endereço em **Authentication → URL Configuration → Redirect URLs** do Supabase.
 5. Após o deploy, abra o link público em uma janela anônima e teste cadastro, login, lançamentos, logout e isolamento entre duas contas.
 
