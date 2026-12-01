@@ -1,0 +1,5 @@
+flet>=0.86,<0.87
+# Flet's web adapter still passes FastAPI's legacy openapi_prefix argument.
+fastapi>=0.100,<0.110
+supabase>=2.15,<3.0
+python-dotenv>=1.0,<2.0
